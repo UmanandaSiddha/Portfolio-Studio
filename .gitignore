@@ -1,0 +1,11 @@
+node_modules
+.sanity
+dist
+.env
+.env.local
+.env.*.local
+sanity.types.ts
+schema.json
+*.log
+.DS_Store
+.env
